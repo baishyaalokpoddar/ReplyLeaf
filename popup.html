@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>ReplyLeaf</title>
+<link rel="stylesheet" href="style.css">
+<header><img src="48.png" width="32" alt=""><b>ReplyLeaf</b><button id="library">Saved (0)</button></header>
+<main id="editor">
+<label for="source">ChatGPT reply</label><select id="source"></select>
+<nav><button id="wa">WhatsApp</button><button id="fb">Facebook</button><button id="plain">Plain text</button></nav>
+<div class="line"><label for="draft">Edit before copying</label><span id="count"></span></div>
+<textarea id="draft" spellcheck="false" placeholder="Open ChatGPT and click ReplyLeaf again, or type your own text here."></textarea>
+<p id="hint"></p>
+<footer><button class="primary" id="copy">Copy for WhatsApp</button><button id="save">Save reply</button></footer>
+</main>
+<main id="shelf" hidden>
+<input type="search" id="search" placeholder="Search saved replies" aria-label="Search saved replies">
+<div id="list"></div>
+<button id="backup">Export backup</button> <button id="restore">Import backup</button>
+<input type="file" id="file" hidden accept=".json">
+<p>Saved only in this Chrome profile. Export before removing the extension.</p>
+</main>
+<div id="status" role="status"></div>
+<script src="format.js"></script><script src="popup.js"></script></html>
